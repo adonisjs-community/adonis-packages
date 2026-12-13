@@ -1,0 +1,15 @@
+name: monoscope
+description: OpenTelemetry tracing and API request/response monitoring for AdonisJS, sent to Monoscope, the open-source observability platform.
+repo: monoscope-tech/monoscope-js
+npm: '@monoscopetech/adonis'
+icon: ''
+github: https://github.com/monoscope-tech/monoscope-js/tree/main/packages/adonis
+website: https://monoscopehq.com/docs/sdks/nodejs/adonisjs/
+learn_more: ''
+category: Monitoring
+type: 3rd-party
+maintainers:
+  - name: Anthony Alaribe
+    github: tonyalaribe
+compatibility:
+  adonis: ^6.0.0
