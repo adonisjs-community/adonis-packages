@@ -1,0 +1,15 @@
+name: fieldtrip
+category: Extensions
+npm: "@fieldtripjs/adonis"
+repo: aarhusgregersen/fieldtrip
+description: Multi-step flows (onboarding, applications, checkouts) as typed, testable state machines, with flow state per request, VineJS fields, validation errors and ace commands.
+compatibility:
+  adonis: ^7.0.0
+firstReleaseAt: "2026-12-16T11:21:29.659Z"
+lastReleaseAt: "2026-12-16T11:21:29.659Z"
+type: 3rd-party
+github: https://github.com/aarhusgregersen/fieldtrip/tree/main/packages/adonis
+website: https://aarhusgregersen.github.io/fieldtrip/guides/adonis/
+maintainers:
+  - name: Martin Aarhus Gregersen
+    github: aarhusgregersen
